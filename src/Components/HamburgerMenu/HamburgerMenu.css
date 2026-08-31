@@ -1,3 +1,4 @@
+/* Desktop nav links (hidden on mobile, where the hamburger menu takes over) */
 @media screen and (max-width: 767px) {
   .navOp {
     display: none;
@@ -5,62 +6,59 @@
 }
 
 @media screen and (min-width: 768px) {
-  .topLeft {
-    display: flex;
-    justify-content: center;
-    text-align: center;
-    padding: 10px;
-    padding-top: 65px;
-    position: absolute;
-    left: 0;
-  }
+  .topLeft,
   .topRight {
     display: flex;
-    justify-content: center;
-    text-align: center;
-    padding: 10px;
-    padding-top: 65px;
+    align-items: center;
+    gap: 28px;
+    padding: 0;
     position: absolute;
-    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
   }
+  .topLeft {
+    left: 24px;
+  }
+  .topRight {
+    right: 24px;
+  }
+
   .navButton {
-    font-size: 15px;
+    font-size: 14px;
     font-family: 'Montserrat', sans-serif;
     text-transform: uppercase;
     font-weight: 600;
-    letter-spacing: 0.2rem;
-    color: #707070;
+    letter-spacing: 0.18em;
+    color: #4a4a4a;
     text-decoration: none;
-      transition: color 0.3s linear;
+    padding: 6px 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s linear, border-color 0.2s linear;
   }
-  .navAa {
-    padding-left: 25px;
+  .navButton:hover {
+    color: #2b2b2b;
   }
-  .navAb {
-    padding-left: 20px;
+  .navButton--active {
+    color: #2b2b2b;
+    border-bottom-color: #2b2b2b;
   }
-  .navBa {
-    padding-right: 20px;
-  }
+
+  /* Legacy per-link paddings are no longer needed (gap handles spacing),
+     but keep the classes as no-ops so they don't override the layout above. */
+  .navAa,
+  .navAb,
+  .navBa,
   .navBb {
-    padding-right: 25px;
+    padding: 0;
   }
 }
 
 @media screen and (min-width: 1440px) {
   .navButton {
-    font-size: 20px;
+    font-size: 16px;
   }
-  .navAa {
-    padding-left: 95px;
-  }
-  .navAb {
-    padding-left: 80px;
-  }
-  .navBa {
-    padding-right: 80px;
-  }
-  .navBb {
-    padding-right: 95px;
+  .topLeft,
+  .topRight {
+    gap: 40px;
   }
 }

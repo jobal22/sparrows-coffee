@@ -1,4 +1,5 @@
 import React from 'react';
+import { NavLink } from 'react-router-dom';
 import { bool } from 'prop-types';
 import { StyledMenu } from './Menu.styled';
 
@@ -8,18 +9,18 @@ const Menu = ({ open, ...props }) => {
 
   return (
     <StyledMenu open={open} aria-hidden={!isHidden} {...props}>
-      <a href="/" tabIndex={tabIndex}>
+      <NavLink exact to='/' tabIndex={tabIndex} activeClassName='menuLink--active'>
         About Us
-      </a>
-      <a href="/book" tabIndex={tabIndex}>
+      </NavLink>
+      <NavLink to='/book' tabIndex={tabIndex} activeClassName='menuLink--active'>
         Book Event
-      </a>
-      <a href="/team" tabIndex={tabIndex}>
+      </NavLink>
+      <NavLink to='/team' tabIndex={tabIndex} activeClassName='menuLink--active'>
         Our Team
-      </a>
-      <a href="/contact" tabIndex={tabIndex}>
+      </NavLink>
+      <NavLink to='/contact' tabIndex={tabIndex} activeClassName='menuLink--active'>
         Let's Chat
-      </a>
+      </NavLink>
     </StyledMenu>
   );
 };

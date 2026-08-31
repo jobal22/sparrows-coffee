@@ -1,49 +1,55 @@
 .contact {
-  padding-top: 110px;
+  padding-top: calc(var(--nav-h) + 24px);
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .contact__content {
+  width: 100%;
+  max-width: 520px;
+  padding: 0 20px;
+  margin: 0 auto;
   text-align: left;
-  width: 280px;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 .contactFormat {
-  margin-top: 20px;
-  margin-bottom: 60px;
-  background-color: white;
-  padding: 20px;
+  margin: 24px 0 48px;
+  background-color: var(--surface);
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
 }
 
 .contactInfo {
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
   text-align: left;
-  max-width: 700px;
 }
 
-.contactInfo > h3 {
-  font-size: 23px;
-  margin: 0px 0px 23.24px;
-  color: #525252;
+.contactInfo > h1 {
+  font-size: clamp(23px, 4vw, 30px);
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.contactInfo > p {
+  color: #666;
+  margin: 0 0 8px;
+  font-size: 16px;
 }
 
 @media screen and (min-width: 768px) {
   .contact__content {
-    width: 500px;
+    max-width: 560px;
   }
 
   .contactFormat {
-    width: 405px;
-    margin-top: 100px;
-    margin-left: auto;
-    margin-right: auto;
-
-  }
-  
-  .contactInfo > h3 {
-    font-size: 28px;
+    margin: 40px 0 64px;
+    padding: 32px;
   }
 
+  .contactInfo > p {
+    font-size: 18px;
+  }
 }

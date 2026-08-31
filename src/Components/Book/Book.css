@@ -1,39 +1,43 @@
 .book {
-  padding-top: 120px;
+  padding-top: calc(var(--nav-h) + 24px);
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .bookInfo {
   font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
   text-align: left;
-  margin-left: 20px;
-  margin-right: 20px;
+  width: 100%;
   max-width: 700px;
+  padding: 0 20px;
+  margin: 0 auto;
 }
 
-.bookInfo > h3 {
-  font-size: 23px;
-  margin: 0px 0px 23.24px;
-  color: #525252;
+.bookInfo > h1 {
+  font-size: clamp(23px, 4vw, 30px);
+  color: var(--muted);
+  margin-bottom: 16px;
 }
 
 .bookInfo > p {
-  margin: 18px 0px 0px;
-  color: #70707080;
+  font-size: 17px;
+  color: #666;
+  margin: 0;
+}
+
+.book__formSection {
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 @media screen and (min-width: 768px) {
   .bookInfo {
-    font-family: 'Montserrat', sans-serif;
-    font-size: 18px;
-    text-align: left;
-    padding: 100px;
-    margin-left: auto;
-    margin-right: auto;
+    padding: 40px 20px 0;
   }
-  
-  .bookInfo > h3 {
-    font-size: 28px;
+  .bookInfo > p {
+    font-size: 19px;
   }
-
 }

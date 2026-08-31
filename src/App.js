@@ -76,8 +76,8 @@ export default class App extends Component {
       <div className='App-container'>
         <div className='content-wrap'>
           <nav className='App__nav'>
-            <Link className='navLink' to={'/'}>
-              <img className='logo img' src={logo} alt='Logo'/>
+            <Link className='navLink' to={'/'} aria-label='Sparrows Coffee home'>
+              <img className='logo' src={logo} alt='Sparrows Coffee logo'/>
             </Link>
             <div className="topnav">
               <div className="hamburger">

@@ -14,14 +14,17 @@ export const StyledBurger = styled.button`
   cursor: pointer;
   padding: 0;
   z-index: 10;
-  :focus {
-    outline: none !important;
-  }    
-  
+  border-radius: 4px;
+
+  :focus-visible {
+    outline: 2px solid #2b2b2b;
+    outline-offset: 4px;
+  }
+
   span {
     width: 2rem;
     height: 0.25rem;
-    background: black;
+    background: #2b2b2b;
     border-radius: 10px;
     transition: all 0.3s linear;
     position: relative;
@@ -40,5 +43,4 @@ export const StyledBurger = styled.button`
   @media screen and (min-width: 768px) {
     display: none;
   }
-
 `;
